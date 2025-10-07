@@ -1,0 +1,3 @@
+# Projeto usa apenas biblioteca standard do Python
+
+
